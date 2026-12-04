@@ -1,47 +1,34 @@
-# PT FlagoDNA Developer Labs 👋
+# FlagoDNA
 
-**FlagoDNA** is an independent ecosystem building intentional software and media.  
-We craft **high-utility tools** that respect privacy and focus on meaningful utility. ❤️ _Mlampah Ing Tresno_
+FlagoDNA is an independent software studio in Indonesia. We build apps for everyday worship, focus, and privacy, guided by *Mlampah Ing Tresno*, which means walking with love.
 
-> **Top 4 Startup in Indonesia (F6S) | 60,000+ Downloads | 15+ Apps Live**
+**90,000+ app downloads · 15+ published apps**
 
----
+## Our apps
 
-## 🛠️ Our Ecosystem
+| App | Category | What it does |
+| --- | --- | --- |
+| [Quran Today](https://flagodna.com/quran-today/) | Worship | An Android Quran reader that remembers your last verse, with no ads or account required. |
+| [Hadis Ku](https://flagodna.com/hadisku/) | Islamic reference | Read hadith offline and check the status of its chain of narration. |
+| [AmalanKu](https://amalanku.github.io/) | Worship | Keep a daily record of your good deeds and reflect on them. |
+| [Lens Browser](https://flagodna.com/lens-browser/) | Privacy | Browse on Android with ad blocking, fingerprinting protection, and automatic history cleanup. |
+| [Sheeply](https://flagodna.com/sheeply/) | Games | Take a short break with a collection of quiet mini-games. |
+| [MTA ONE](https://flagodna.com/mta-one/) | Education | Find resources and media for following MTA study sessions. |
+| [FastiShare](https://flagodna.com/project/fastishare/) | Utility | Send files between devices on the same local network, without internet or cloud storage. |
+| [Jira Unofficial Desktop](https://cas8398.github.io/jira-desktop-unofficial/) | Utility | Open Jira in a dedicated desktop window with an unofficial Tauri app. |
 
-Our philosophy, **"Mlampah Ing Tresno"**, guides every project: craftsmanship, privacy, and intentional design.  
-We aim to create software and media that truly serve their users, without the noise of modern attention-driven apps.
+[Browse all FlagoDNA apps](https://flagodna.com/#projects)
 
-| Project                                                                             | Category     | Description / Impact                                                                                 |
-| :---------------------------------------------------------------------------------- | :----------- | :--------------------------------------------------------------------------------------------------- |
-| [**Hadis Ku**](https://flagodna.com/project/hadis-ku/)                              | Books & Ref  | A complete 14 Imam Hadith collection with verified Sanad chains. Ideal for scholars and learners.    |
-| [**AmalanKu**](https://flagodna.com/project/amalan-ku/)                             | Productivity | Private daily worship tracker. All data stays local; no ads, no trackers, designed for personal use. |
-| [**FastiQuran**](https://flagodna.com/project/fastiquran/)                          | Spiritual    | Ad-free, high-utility Quran reading experience. Works seamlessly across devices.                     |
-| [**Lens Browser**](https://play.google.com/store/apps/details?id=com.flagodna.lens) | Privacy      | Private web browsing with built-in AdBlock, no tracking, and offline-friendly features.              |
-| [**Sheeply**](https://flagodna.com/project/sheeply/)                                | Games        | Calm, minimalistic mini-games for stress relief and meditation breaks.                               |
-| [**MTA ONE**](https://flagodna.com/project/mta-one/)                                | Education    | Centralized platform for MTA studies, resources, and community media content.                        |
-| [**FastiShare**](https://github.com/flagodna-developer/FastiShare)                  | Utility      | Peer-to-peer local network file sharing. No cloud required; privacy-first design.                    |
-| [**Jira Unofficial**](https://github.com/cas8398/jira-desktop-unofficial)           | Tool         | Desktop wrapper for Jira built with Tauri. Minimal UI, distraction-free project management.          |
+## How we work
 
----
+- **Privacy first.** We minimize data collection and make tools that can work offline where possible.
+- **Respect for attention.** We design around the task you came to do so you can get back to your day.
+- **Independent by design.** We’re self-funded and build from Indonesia.
 
-## 🌿 Why FlagoDNA?
+## Connect with us
 
-- **Privacy-First:** Most apps require no registration and store data locally. Users retain full control.
-- **Intentional Design:** Tools built to help you focus and do meaningful work, avoiding the noise of attention economy apps.
-- **Independent Lab:** Fully self-funded and community-driven, enabling freedom to experiment with ideas that matter.
-
----
-
-## 📬 Connect with Us
-
-- **Official Website:** [flagodna.com](https://flagodna.com)
-- **Founder Profile:** [Cahyanudien Aziz Saputra](https://www.cahyanudien.site)
-- **Email:** `superflagodna@gmail.com`
-
----
-
-**❤️ MLAMPAH ING TRESNO**  
-_FlagoDNA: An independent ecosystem building intentional software & media._
-
-[Visit FlagoDNA](https://flagodna.com)
+- [Official website](https://flagodna.com/)
+- [Roadmap](https://flagodna.com/roadmap/)
+- [Press kit](https://flagodna.com/press/)
+- [Founder profile](https://www.cahyanudien.site/)
+- [Contact FlagoDNA](https://flagodna.com/contact/)
